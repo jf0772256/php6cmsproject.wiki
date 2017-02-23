@@ -1,4 +1,4 @@
-#Creating Posts
+# Posts
 
 NOTE: this page represents an uncompleted process, and will be updated as code and function is added.
 
