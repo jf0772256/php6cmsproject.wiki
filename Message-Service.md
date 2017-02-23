@@ -12,12 +12,14 @@ As an administrator of your new site, you will no doubt want to communicate with
 ###To review messages that have been sent:
 
 * The user on logging in, or selecting options or anything on the site, will pull a new check of the messages available and the unread ones will be counted and the badge next to the Read Messages button will indicate the number of unread messages in the logged in users inbox. 
-* The user will then need to click on Read Messages to access the list of mail messages. The system lists them from the newest to the oldest. so the newest one will be at the top, select that one and the message will display to the immediate right hand side. below the message you will be able to select 4 options. 
+* Unread messages will have a bold subject line, as well as being light blue in background color, Read messages will have un-bolded font and will be a grayish color. 
+* The newest message will display if you have any messages, but will still have to be clicked to confirm that it has been read. 
+* If you do not have any new messages a display will show indicating that there are no mail messages received yet.
 
+You have one of the following three options to select with the message that you have selected:
 * Reply - Opens the reply to message box and you can edit the message subject and enter text in the body, but the same limits exists for the replies that are given to the original message.
-* Mark Read/Unread - Sends to the server that the message is to be marked as read or unread, the page will require you to return to the dashboard at this time, although we will be working on making that better as time goes on.
 * Delete Message - Flags the message as deleted by the user. This doesn't actually remove the message from the server, but instead flags it, and filters the message from your list. We will cover the administration of the messages in a moment.
-* Mark Spam -  Flags message as spam, like with deleted messages it is not yet been removed from the server, it does filter the message out of your message list.
+* Mark Spam -  Flags message as spam, like with deleted messages it is not yet been removed from the server, it does filter the message out of your message list, this action is not typically reversible... USE CAUTION.
 
 ###Administer Messages
 Only an admin can undo the deleted message flag. Server admins can manually remove the spam flag, But it is not part of the code, and likely will not be. At the whim of the admin, per their schedule a purge of spam messages, deleted messages, or both, once done this action actually deletes and removes the message from the server permanently.
