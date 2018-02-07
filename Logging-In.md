@@ -1,4 +1,4 @@
-#Logging In
+# Logging In
 
 The process is quite simple, Once registered successfully to the site, you will have a username and password. you can place these into the respective box and press the log in button.
 
