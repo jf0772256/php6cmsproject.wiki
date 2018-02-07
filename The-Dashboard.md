@@ -1,4 +1,4 @@
-#The Dashboard
+# The Dashboard
 ## The interface of registered users, mods, and admins
 
 ### The Interface:
