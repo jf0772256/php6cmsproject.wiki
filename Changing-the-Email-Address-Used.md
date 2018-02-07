@@ -1,4 +1,4 @@
-#How you can change the email address on file
+# How you can change the email address on file
 
 ### As a user:
 After successful login, you will have options to the right of your dashboard. One option will be to change your email. click there and you will be directed to the email change area. You will need to enter your new email address. Press the 'Change Email Button' You will either get an error message or you will get a success message you will see this message on the user dashboard. You will still see the old email address on the page. The change has been made assuming that you followed the guidelines for the email addresses below.
