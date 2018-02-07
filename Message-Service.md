@@ -1,5 +1,5 @@
-#1 Message Service
-#3 Allowing Users to communicate.
+h1.Message Service
+h3.Allowing Users to communicate.
 
 As an administrator of your new site, you will no doubt want to communicate with users and they with you, this can now be done internally as we have rolled out the message service. Here is how it works:
 
